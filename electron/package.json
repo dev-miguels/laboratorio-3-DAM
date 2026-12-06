@@ -2,14 +2,38 @@
   "name": "@agenda/electron",
   "private": true,
   "version": "0.1.0",
+  "description": "Aplicación de escritorio de Agenda U",
+  "author": "Miguel Isaac Amaya",
   "type": "module",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "dev": "cross-env ELECTRON_DEV=true electron ."
+    "dev": "cross-env ELECTRON_DEV=true electron .",
+    "build:win": "electron-builder --win"
   },
   "devDependencies": {
     "cross-env": "^7.0.3",
-    "electron": "^45.6.1"
+    "electron": "^45.6.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.agenda.u",
+    "productName": "Agenda U",
+    "npmRebuild": false,
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "main.js",
+      "assets/icon.ico"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
   }
 }
