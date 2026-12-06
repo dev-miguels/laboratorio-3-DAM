@@ -1,1 +1,45 @@
 # laboratorio-3-DAM
+
+# Agenda U
+
+Aplicación web y de escritorio para gestionar notas rápidas y actividades académicas por materia, desarrollada en arquitectura monorepo con React, Node.js/Express, MongoDB y Electron[cite: 2, 4].
+
+## Enlaces del proyecto
+
+* **Versión web en línea:** [https://agenda-u-web.onrender.com](https://agenda-u-web.onrender.com)[cite: 2, 4]
+* **API desplegada:** [https://agenda-u-api.onrender.com](https://agenda-u-api.onrender.com)[cite: 1]
+
+## Características principales
+
+* **Autenticación de usuarios:** registro de cuenta y cierre/inicio de sesión[cite: 2, 4].
+* **Gestión de actividades y notas rápidas:** creación, edición, cambio rápido de estado (`Pendiente`, `En progreso`, `Hecho`), eliminación y filtrado por materia, estado o prioridad (`Baja`, `Media`, `Alta`).
+* **Persistencia de datos:** almacenamiento en base de datos para conservar usuarios, materias, actividades y cambios al recargar o reabrir la aplicación.
+* **Doble formato:** accesible desde navegador web y como aplicación de escritorio mediante Electron.
+
+## Estructura del monorepo
+
+* `client/`: interfaz frontend construida con React y Vite.
+* `server/`: backend API en Node.js y Express conectada a la base de datos.
+* `electron/`: contenedor de aplicación de escritorio con Electron.
+
+## Requisitos previos
+
+* **Node.js** (versión 20 o superior recomendada; en despliegue se utiliza Node 24)[cite: 1].
+* **pnpm** (gestor de paquetes del workspace).
+* Acceso a una base de datos **MongoDB** (por ejemplo, MongoDB Atlas).
+
+## Configuración de variables de entorno
+
+No incluyas archivos `.env`, contraseñas reales ni credenciales privadas en el repositorio.
+
+Configura las variables necesarias en tu entorno local (por ejemplo en `server/.env` según lo que requiera tu servidor) antes de iniciar el backend:
+
+* `MONGODB_URI`: cadena de conexión a tu base de datos MongoDB.
+* `PORT` / `WEB_ORIGIN`: configuración del puerto del servidor y del origen permitido según tu entorno[cite: 1].
+
+## Ejecución en local
+
+Instala las dependencias desde la raíz del monorepo:
+
+```bash
+pnpm install
