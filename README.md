@@ -43,3 +43,33 @@ Instala las dependencias desde la raíz del monorepo:
 
 ```bash
 pnpm install
+
+## Ejecución en local
+
+Instala las dependencias desde la raíz del monorepo:
+
+```bash
+pnpm install
+```
+
+Para ejecutar la aplicación completa en desarrollo, abre tres terminales desde la raíz del proyecto:
+
+1. Iniciar el servidor (server):
+
+```bash
+pnpm dev:server
+```
+
+2. Iniciar el cliente web (client):
+
+```bash
+pnpm dev:client
+```
+
+3. Abrir la versión de escritorio (electron):
+
+```bash
+pnpm dev:electron
+```
+
+*(Asegúrate de tener levantados el servidor y el cliente antes de abrir la ventana de Electron para probar el flujo completo).*
