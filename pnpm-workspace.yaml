@@ -1,0 +1,9 @@
+packages:
+  - "server"
+  - "client"
+  - "electron"
+
+allowBuilds:
+  argon2: true
+  esbuild: true
+  electron: true

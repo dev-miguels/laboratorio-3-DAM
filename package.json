@@ -1,0 +1,11 @@
+{
+  "name": "agenda-u",
+  "private": true,
+  "scripts": {
+    "dev:server": "pnpm --filter @agenda/server dev",
+    "dev:client": "pnpm --filter @agenda/client dev",
+    "dev:electron": "pnpm --filter @agenda/electron start",
+    "build": "pnpm --filter @agenda/client build",
+    "test": "pnpm --filter @agenda/server test"
+  }
+}
