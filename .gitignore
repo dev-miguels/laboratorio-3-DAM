@@ -1,6 +1,16 @@
-node_modules
-dist
+# Dependencias y builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Variables de entorno y secretos
 .env
 .env.*
+!.env.example
+
+# Logs y archivos temporales del sistema
 *.log
+npm-debug.log*
+pnpm-debug.log*
 .DS_Store
+Thumbs.db
