@@ -1,4 +1,9 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { app, BrowserWindow, shell } from "electron";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const DEV_URL = process.env.AGENDA_WEB_URL || "http://localhost:5173";
 
@@ -8,6 +13,7 @@ function createMainWindow() {
     height: 760,
     minWidth: 800,
     minHeight: 560,
+    icon: path.join(__dirname, "assets", "icon.ico"),
     webPreferences: {
       nodeIntegration: false,
       contextIsolation: true,
