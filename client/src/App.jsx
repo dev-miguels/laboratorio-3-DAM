@@ -42,10 +42,10 @@ function AuthScreen() {
 
   return (
     <main style={{ maxWidth: 420, margin: "48px auto", fontFamily: "system-ui, sans-serif" }}>
-      <h1>Agenda U</h1>
+      <h1>Agenda Universitaria</h1>
       <p>
         {mode === "login"
-          ? "Inicia sesión para gestionar tus notas rápidas y actividades por materia."
+          ? "Registrate o inicia sesión"
           : "Crea tu cuenta (contraseña de al menos 12 caracteres)."}
       </p>
 
